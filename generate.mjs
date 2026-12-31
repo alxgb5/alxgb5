@@ -412,7 +412,7 @@ ${cfg.links.map((l) => link(l.url, `<picture><source media="(prefers-color-schem
 <h3>${esc(cfg.projects.heading)}</h3>
 
 <p align="center">
-${cfg.projects.items.map((p) => link(p.url, picture('project-' + p.id, projectAlt(p), '416'))).join('\n')}
+${cfg.projects.items.map((p) => link(p.url, picture('project-' + p.id, projectAlt(p), '408'))).join('\n')}
 </p>
 
 <p align="center">
