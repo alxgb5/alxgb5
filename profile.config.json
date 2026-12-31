@@ -1,0 +1,164 @@
+{
+  "breakpoint": 1012,
+  "themes": {
+    "dark": {
+      "bg": "#0a0a0a",
+      "border": "#262626",
+      "fg": "#ededed",
+      "muted": "#a1a1a1",
+      "faint": "#6f6f6f",
+      "grid": "#1c1c1c",
+      "accent": "#ff7f50",
+      "accentText": "#ff7f50"
+    },
+    "light": {
+      "bg": "#ffffff",
+      "border": "#e4e4e4",
+      "fg": "#171717",
+      "muted": "#555555",
+      "faint": "#767676",
+      "grid": "#eeeeee",
+      "accent": "#ff7f50",
+      "accentText": "#b8420f"
+    }
+  },
+  "logo": "source/logo.svg",
+  "hero": {
+    "name": ["Alexandre", "Brun-Giglio"],
+    "role": "Software Engineer at Fulll",
+    "location": "Aix-en-Provence, France",
+    "headline": "I build web products, and I live with them",
+    "headlineAccent": "for years.",
+    "url": "https://www.alxgb.dev/en/"
+  },
+  "links": [
+    {"id": "website", "label": "alxgb.dev", "url": "https://www.alxgb.dev/en/", "primary": true},
+    {"id": "linkedin", "label": "LinkedIn", "url": "https://www.linkedin.com/in/alexandre-brun-giglio"},
+    {"id": "x", "label": "X", "url": "https://x.com/alxgb_dev"},
+    {"id": "contact", "label": "Contact", "url": "https://www.alxgb.dev/en/contact/"}
+  ],
+  "terminal": {
+    "title": "alexandre@aix: ~",
+    "columns": [
+      {
+        "command": "whoami",
+        "rows": [
+          ["from", "Ajaccio, Corsica"],
+          ["since", "2019, building for the web"],
+          ["indie", "freelance web & mobile"],
+          ["makes", "sites, web apps, CRMs"],
+          ["for", "SMBs and digital products"],
+          ["pace", "few projects at a time"]
+        ]
+      },
+      {
+        "command": "cat stack.yml",
+        "rows": [
+          ["web", "React · Next.js · Tailwind CSS"],
+          ["sites", "Astro · TypeScript"],
+          ["back", "NestJS · PostgreSQL · Supabase"],
+          ["mobile", "React Native · Expo"],
+          ["side", "Rust · Hono · SQLite"],
+          ["ship", "GitHub CI · Docker · Coolify"]
+        ]
+      }
+    ]
+  },
+  "journey": {
+    "heading": "Journey",
+    "steps": [
+      {"place": "Aix Ynov Campus", "title": "Master's degree", "note": "Web development"},
+      {"place": "Nextalys", "title": "Consultancy", "note": "National accounts"},
+      {"place": "EKIP Méditerranée", "title": "Hosted services", "note": "Marseille and Bastia"},
+      {"place": "Fulll", "title": "Software Engineer", "note": "Today"}
+    ],
+    "caption": "Started with Angular and NestJS. Now mostly React, Astro and TypeScript."
+  },
+  "projects": {
+    "heading": "Things I build",
+    "items": [
+      {
+        "id": "jibu",
+        "name": "jibu",
+        "kind": "Product · live",
+        "icon": "bars",
+        "description": "Budgeting for one or two people, without connecting a bank.",
+        "stack": "Next.js · Supabase · Expo · Stripe",
+        "url": "https://jibu.fr/",
+        "linkLabel": "jibu.fr",
+        "points": [
+          "Shared budgets and statement import",
+          "Installable web app, mobile app in progress",
+          "Designed, built and run end to end"
+        ]
+      },
+      {
+        "id": "ruche",
+        "name": "Ruche",
+        "kind": "Open source",
+        "icon": "hive",
+        "description": "A small supervisor for self-hosted GitHub Actions runners, with a web UI.",
+        "stack": "Rust · bubblewrap · Docker",
+        "url": "https://github.com/alxgb5/ruche",
+        "linkLabel": "Repository",
+        "points": [
+          "One sandboxed, disposable runner per job",
+          "A single ~4 MB binary, light at idle",
+          "Known limits documented, not hidden"
+        ]
+      },
+      {
+        "id": "tanko",
+        "name": "Tanko",
+        "kind": "Personal project",
+        "icon": "books",
+        "description": "A self-hosted manga library. Follow series and read on browser, Kindle, iPad or Kobo.",
+        "stack": "TypeScript · Hono · SQLite",
+        "url": "https://www.alxgb.dev/en/work/tanko/",
+        "linkLabel": "Case study",
+        "points": [
+          "Built-in manga and EPUB reader, offline",
+          "Alerts when a new volume is out",
+          "One Docker image, one SQLite file"
+        ]
+      },
+      {
+        "id": "github-pr-group",
+        "name": "GitHub PR Group",
+        "kind": "Chrome extension",
+        "icon": "tabs",
+        "description": "Gathers the pull requests waiting for your review into one tab group.",
+        "stack": "JavaScript · Manifest V3",
+        "url": "https://github.com/alxgb5/github-pr-group",
+        "linkLabel": "Repository",
+        "points": [
+          "Syncs with your review queue every 2 min",
+          "Mute repositories, filter out Dependabot",
+          "Never closes the tab you are reading"
+        ]
+      }
+    ],
+    "more": [
+      {"label": "Captura", "url": "https://github.com/alxgb5/captura"},
+      {"label": "Axoquest", "url": "https://www.alxgb.dev/en/work/axoquest/"},
+      {"label": "All case studies", "url": "https://www.alxgb.dev/en/work/"}
+    ]
+  },
+  "practices": {
+    "heading": "How I work",
+    "items": [
+      {"title": "One bug fixed, one test added.", "note": "Every fix ships with its regression test."},
+      {"title": "Migrations only add, never drop.", "note": "A release should never cost anyone their data."},
+      {"title": "You can replace me.", "note": "Documented code, content editable without me."},
+      {"title": "Release notes people can read.", "note": "Written for the people using the product."}
+    ]
+  },
+  "footer": {
+    "title": "Thanks for stopping by.",
+    "accent": "Say hi.",
+    "note": "Web and mobile, from Aix-en-Provence.",
+    "mail": "hey@alxgb.dev",
+    "button": "Get in touch",
+    "url": "https://www.alxgb.dev/en/contact/"
+  }
+}
